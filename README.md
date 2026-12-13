@@ -17,6 +17,8 @@ I am an independent student developer currently studying in Class 12 and prepari
   <a href="https://netspd-shivam.netlify.app/" target="_blank" style="font-size: 18px; font-weight: bold; color: #00d2ff; text-decoration: none; border: 2px solid #00d2ff; padding: 10px 20px; border-radius: 8px; display: inline-block;">
     🌐 👉 VISIT LIVE SITE - CLICK HERE 👈 🌐
   </a>
+  <br><br>
+  <p><em>Site prepared on: 25 Nov 2026</em></p>
 </div>
 
 ---
