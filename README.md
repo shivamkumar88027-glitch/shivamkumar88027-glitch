@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi there, I'm Shivam Kumar Barnwal 👋
 
-<!--
-**shivamkumar88027-glitch/shivamkumar88027-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
 
-Here are some ideas to get you started:
+I am an independent student developer currently studying in Class 12 and preparing for the JEE exams. I have a deep passion for computer science, logical problem-solving, and building functional real-world applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Project
+
+<div align="center">
+  <h3>⚡ NetSpd — Real-Time Internet Speed Meter ⚡</h3>
+  <p>A web-based network utility built using JavaScript, HTML, and CSS to calculate latency, download, and upload speeds in real time.</p>
+  <a href="https://netlify.app" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+</div>
+
+---
+
+### 💻 Core Tech Stack & Tools
+
+<p align="left">
+  <a href="https://mozilla.org" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
+  </a> &nbsp;
+  <a href="https://w3.org" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
+  </a> &nbsp;
+  <a href="https://w3schools.com" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
+  </a> &nbsp;
+  <a href="https://visualstudio.com" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="vscode" width="40" height="40"/>
+  </a>
+</p>
+
+*   **Languages & Concepts:** JavaScript, Basic Logic, Algorithms
+*   **Front-end Development:** Interactive UI/UX Development, Modern Web APIs
+*   **Deployment & Cloud:** Netlify Hosting & AI Tools
+
+---
+
+### 📊 My GitHub Stats
+
+<p align="left">
+  <img src="https://vercel.app" alt="Shivam's GitHub Stats" height="160" />
+  <img src="https://vercel.app" alt="Top Languages" height="160" />
+</p>
+
+---
+
+<p align="center">
+  <em>“Code is like humor. When you have to explain it, it’s bad.”</em> <br>
+  <strong>Balancing Boards, JEE Prep, and Code everyday! 🎓⚡</strong>
+</p>
