@@ -13,7 +13,7 @@ I am an independent student developer currently studying in Class 12 and prepari
   <h3>⚡ NetSpd — Real-Time Internet Speed Meter ⚡</h3>
   <p>A web-based network utility built using JavaScript, HTML, and CSS to calculate latency, download, and upload speeds in real time.</p>
   
-  <!-- Direct, highly visible text link that never breaks -->
+  <!-- Sahi aur exact website link niche add kar diya hai -->
   <a href="https://netlify.app" target="_blank" style="font-size: 18px; font-weight: bold; color: #00d2ff; text-decoration: none; border: 2px solid #00d2ff; padding: 10px 20px; border-radius: 8px; display: inline-block;">
     🌐 👉 VISIT LIVE SITE - CLICK HERE 👈 🌐
   </a>
