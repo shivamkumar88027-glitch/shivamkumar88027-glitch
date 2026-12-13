@@ -9,13 +9,15 @@ I am an independent student developer currently studying in Class 12 and prepari
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Live Project
 
 <div align="center">
   <h3>⚡ NetSpd — Real-Time Internet Speed Meter ⚡</h3>
   <p>A web-based network utility built using JavaScript, HTML, and CSS to calculate latency, download, and upload speeds in real time.</p>
-  <a href="https://netlify.app" target="_blank">
-    <img src="https://shields.io" />
+  
+  <!-- Direct and Clickable Website Link Button -->
+  <a href="https://netlify.app" target="_blank" style="text-decoration:none;">
+    <img src="https://shields.io👉_Visit_Live_Site-Click_Here-00d2ff?style=for-the-badge&logo=netlify&logoColor=white" alt="Visit NetSpd Website" />
   </a>
 </div>
 
@@ -30,7 +32,7 @@ I am an independent student developer currently studying in Class 12 and prepari
   <a href="https://w3.org" target="_blank" rel="noreferrer">
     <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
   </a> &nbsp;
-  <a href="https://w3schools.com" target="_blank" rel="noreferrer">
+  <a href="https://w3.org" target="_blank" rel="noreferrer">
     <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
   </a> &nbsp;
   <a href="https://visualstudio.com" target="_blank" rel="noreferrer">
