@@ -1,9 +1,7 @@
 # Hi there, I'm Shivam Kumar Barnwal 👋
 
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+🌐 **Status:** Class 12 Student | JEE Aspirant  
+💻 **Focus:** Software & Web Development
 
 I am an independent student developer currently studying in Class 12 and preparing for the JEE exams. I have a deep passion for computer science, logical problem-solving, and building functional real-world applications.
 
@@ -15,9 +13,9 @@ I am an independent student developer currently studying in Class 12 and prepari
   <h3>⚡ NetSpd — Real-Time Internet Speed Meter ⚡</h3>
   <p>A web-based network utility built using JavaScript, HTML, and CSS to calculate latency, download, and upload speeds in real time.</p>
   
-  <!-- Fixed Direct Live Site Button -->
-  <a href="https://netlify.app" target="_blank" style="text-decoration:none;">
-    <img src="https://shields.io" alt="Visit NetSpd Website" />
+  <!-- Direct, highly visible text link that never breaks -->
+  <a href="https://netlify.app" target="_blank" style="font-size: 18px; font-weight: bold; color: #00d2ff; text-decoration: none; border: 2px solid #00d2ff; padding: 10px 20px; border-radius: 8px; display: inline-block;">
+    🌐 👉 VISIT LIVE SITE - CLICK HERE 👈 🌐
   </a>
 </div>
 
@@ -25,29 +23,21 @@ I am an independent student developer currently studying in Class 12 and prepari
 
 ### 💻 Core Tech Stack & Tools
 
-<p align="left">
-  <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/> &nbsp;
-  <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/> &nbsp;
-  <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/> &nbsp;
-  <img src="https://githubusercontent.com" alt="vscode" width="40" height="40"/>
-</p>
-
-*   **Languages & Concepts:** JavaScript, Basic Logic, Algorithms
-*   **Front-end Development:** Interactive UI/UX Development, Modern Web APIs
-*   **Deployment & Cloud:** Netlify Hosting & AI Tools
+*   **🟨 JavaScript:** Core programming language, functional web development & basic logic.
+*   **🟧 HTML5:** Structuring clean, semantic, and modern responsive layouts.
+*   **🟦 CSS3:** Designing modern dark-themed interactive UI/UX components.
+*   **🔵 VS Code:** Primary IDE for writing code, debugging, and terminal automation.
 
 ---
 
-### 📊 My GitHub Stats
-
-<p align="left">
-  <img src="https://vercel.app" alt="Shivam's GitHub Stats" height="160" />
-  <img src="https://vercel.app" alt="Top Languages" height="160" />
-</p>
+### 📚 Learning Profile & Focus
+*   **Languages & Concepts:** JavaScript, Problem Solving, Logic Development.
+*   **Front-end Systems:** Multi-stream HTTP measurement, modern browser Web APIs.
+*   **Cloud & Deployment:** Host automation via Netlify cloud workflows.
 
 ---
 
 <p align="center">
-  <em>“Code is like humor. When you have to explain it, it’s bad.”</em> <br>
-  <strong>Balancing Boards, JEE Prep, and Code everyday! 🎓⚡</strong>
+  <em>“Code is like humor. When you have to explain it, it’s bad.”</em> <br><br>
+  <strong>🎯 Balancing Boards, JEE Prep, and Code every day! 🎓⚡</strong>
 </p>
